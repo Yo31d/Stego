@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba 1</title>
+
+    <style>
+        body{
+            margin:0;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background-color:#111;
+        }
+
+        .contenedor{
+            display:flex;
+            align-items:center;
+            gap:80px; /* Separación entre los textos y la imagen */
+        }
+
+        .imagen{
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+        }
+
+        .titulo{
+            color:white;
+            font-size:32px;
+            margin-bottom:15px;
+            font-family:Arial, sans-serif;
+        }
+
+        img{
+            width:450px;
+            max-width:90%;
+            height:auto;
+        }
+
+        .oculto{
+            color:#111; /* Mismo color que el fondo */
+            font-size:40px; /* Texto más grande */
+            text-align:center;
+            line-height:1.5;
+        }
+
+        .oculto::selection{
+            background:#0066ff;
+            color:white;
+        }
+
+        .oculto::-moz-selection{
+            background:#0066ff;
+            color:white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <div class="oculto">
+            cont:<br>
+            3112
+        </div>
+
+        <div class="imagen">
+            <div class="titulo">OpenStego</div>
+            <img src="Custode2.jpg.bmp" alt="Imagen">
+        </div>
+
+        <div class="oculto">
+            coord:<br>
+            -0.670396
+        </div>
+
+    </div>
+
+</body>
+</html>
